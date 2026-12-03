@@ -1,0 +1,9 @@
+{
+  "name": "rupa-small-cinema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RUPA'SMALL cinema website and booking server",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
